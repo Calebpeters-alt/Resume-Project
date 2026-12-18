@@ -1,0 +1,675 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+}
+
+.container {
+    margin: 0 auto;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background-color: white;
+    border-bottom: 1px solid black;
+}
+
+.header-content, nav, .contact-links {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.header-content {
+    justify-content: space-between;
+    padding: 10px 0;
+}
+
+.logo img {
+    width: 90px;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+a {
+    color: black;
+}
+
+a:hover {
+    color: #555;
+}
+
+main {
+    padding: 20px 0;
+}
+
+main > section {
+    margin-bottom: 30px;
+}
+
+.favorites, .gallery-images {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.favorites img, .gallery-box img, .image-box img {
+    width: 100%;
+}
+
+.gallery-box, .image-box {
+    border: 1px solid black;
+    padding: 10px;
+    margin: 0;
+}
+
+.gallery-box {
+    text-align: center;
+    text-decoration: none;
+}
+
+.gallery-box:hover {
+    background-color: lightgray;
+}
+
+.gallery-box h2 {
+    margin-top: 0;
+}
+
+.overview {
+    display: flex;
+    align-items: flex-start;
+    border-top: 1px solid black;
+    padding-top: 20px;
+}
+
+.overview-link {
+    width: 25%;
+    padding-right: 15px;
+}
+
+.overview-text {
+    width: 75%;
+}
+
+.overview-link h2 {
+    margin-top: 0;
+}
+
+dt {
+    font-weight: bold;
+}
+
+dd {
+    margin: 0 0 10px;
+}
+
+.faq details {
+    border: 1px solid black;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+.faq summary {
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.faq summary:hover {
+    background-color: lightgray;
+}
+
+.about {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+.about article {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+form, fieldset {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+fieldset {
+    min-width: 0;
+}
+
+.form-fields {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.form-fields label {
+    display: flex;
+    flex-direction: column;
+}
+
+input, select, textarea, button {
+    font: inherit;
+    max-width: 100%;
+}
+
+input, select, textarea {
+    padding: 6px;
+}
+
+button {
+    align-self: flex-start;
+    padding: 8px 20px;
+}
+
+footer {
+    border-top: 1px solid black;
+    padding: 15px 0;
+}
+
+.contact-links {
+    overflow-wrap: anywhere;
+}
+
+/* Colors and section styling */
+body {
+    background-color: #fffaf4;
+    color: #34203a;
+}
+
+header, footer {
+    background-color: #7042a0;
+    color: white;
+    border: none;
+}
+
+header a, footer a {
+    color: white;
+}
+
+nav a {
+    text-decoration: underline;
+    font-weight: bold;
+    padding: 8px;
+}
+
+header a:hover, footer a:hover {
+    color: #fff0a0;
+}
+
+.logo img {
+    background-color: white;
+    border-radius: 8px;
+}
+
+a {
+    color: #532578;
+}
+
+a:hover {
+    color: #75204e;
+}
+
+h1 {
+    text-align: center;
+}
+
+main > section {
+    border: 3px solid #9160d1;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.intro {
+    background-color: #ffd0e5;
+    border: 3px solid #d94f91;
+}
+
+.favorite-section {
+    background-color: #fff0a0;
+    border: 3px solid #c49a19;
+}
+
+.favorite-section h2 {
+    text-align: center;
+}
+
+.favorites img {
+    border: 4px solid white;
+    border-radius: 8px;
+}
+
+.overview {
+    border: none;
+}
+
+.overview-link img {
+    border: 4px solid white;
+    border-radius: 8px;
+}
+
+.overview-text ul {
+    margin-top: 0;
+}
+
+.gallery-section, .gallery-page main > h1 {
+    background-color: #b8e8ff;
+    border: 3px solid #3298c7;
+}
+
+.faq-section, .faq-page main > h1 {
+    background-color: #dcc8ff;
+    border: 3px solid #9160d1;
+}
+
+.contact-section, .contact-page main > h1 {
+    background-color: #b8f2cf;
+    border: 3px solid #319b65;
+}
+
+.about-section, .about-page main > h1 {
+    background-color: #ffd1a6;
+    border: 3px solid #d98236;
+}
+
+.gallery-box, .image-box {
+    border: 2px solid #7042a0;
+    border-radius: 10px;
+    background-color: white;
+}
+
+.gallery-box img {
+    height: 190px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.gallery-box:hover {
+    background-color: #fff0a0;
+    border-color: #75204e;
+}
+
+.gallery-box:nth-child(1), .bodypaint-page main > h1, .bodypaint-page .gallery-images {
+    background-color: #ffd0e5;
+    border: 3px solid #d94f91;
+}
+
+.gallery-box:nth-child(2), .customdesigns-page main > h1, .customdesigns-page .gallery-images {
+    background-color: #b8e8ff;
+    border: 3px solid #3298c7;
+}
+
+.gallery-box:nth-child(3), .designinspo-page main > h1, .designinspo-page .gallery-images {
+    background-color: #fff0a0;
+    border: 3px solid #c49a19;
+}
+
+.gallery-box:nth-child(4), .glitterbar-page main > h1, .glitterbar-page .gallery-images {
+    background-color: #dcc8ff;
+    border: 3px solid #9160d1;
+}
+
+.gallery-box:nth-child(5), .halloween-page main > h1, .halloween-page .gallery-images {
+    background-color: #ffd1a6;
+    border: 3px solid #d98236;
+}
+
+.gallery-box:nth-child(6), .uvglowpaint-page main > h1, .uvglowpaint-page .gallery-images {
+    background-color: #b8f2cf;
+    border: 3px solid #319b65;
+}
+
+.gallery-box:hover {
+    background-color: white;
+}
+
+main > h1 {
+    padding: 15px;
+    border-radius: 12px;
+}
+
+.faq {
+    background-color: #dcc8ff;
+    border: 3px solid #9160d1;
+}
+
+.faq details {
+    background-color: white;
+    border: 1px solid #7042a0;
+    border-radius: 8px;
+}
+
+.faq summary:hover {
+    background-color: #fff0a0;
+}
+
+.contact-page main > .contact-links {
+    background-color: #b8f2cf;
+    border: 3px solid #319b65;
+}
+
+.contact-page main > section:not(.contact-links) {
+    background-color: #b8e8ff;
+    border: 3px solid #3298c7;
+}
+
+fieldset {
+    background-color: #fffaf4;
+    border: 1px solid #7042a0;
+    border-radius: 8px;
+    padding: 15px;
+}
+
+legend {
+    font-weight: bold;
+}
+
+input, select, textarea {
+    background-color: white;
+    color: #34203a;
+    border: 1px solid #7042a0;
+    border-radius: 4px;
+}
+
+button {
+    background-color: #7042a0;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+.about {
+    border: 3px solid #d98236;
+    background-color: #ffd1a6;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+}
+
+.about article img {
+    border: 4px solid white;
+    border-radius: 8px;
+}
+
+
+/* Keyboard focus */
+a:focus-visible, summary:focus-visible, input:focus-visible,
+select:focus-visible, textarea:focus-visible, button:focus-visible {
+    outline: 3px solid #34203a;
+    outline-offset: 3px;
+}
+
+header a:focus-visible, footer a:focus-visible {
+    outline-color: #fff0a0;
+}
+
+button:focus-visible {
+    outline-color: #34203a;
+}
+
+/* Mobile */
+@media (max-width: 767px) {
+    .container {
+        width: 280px;
+        max-width: 95%;
+    }
+
+    nav {
+        flex: 1;
+        gap: 8px;
+    }
+
+    .logo img {
+        width: 60px;
+    }
+
+    .favorites img, .gallery-box, .image-box, .form-fields label {
+        width: 100%;
+    }
+
+    .overview, .about {
+        flex-direction: column;
+    }
+
+    .overview-link, .overview-text, .about section, .about article {
+        width: 100%;
+    }
+
+    .overview-link {
+        padding-right: 0;
+    }
+
+}
+/* Tablet */
+@media (min-width: 768px) and (max-width: 959px) {
+    .container {
+        width: 724px;
+    }
+
+    .favorites img, .gallery-box, .image-box, .form-fields label {
+        width: 47%;
+    }
+
+    .about section {
+        width: 60%;
+    }
+
+    .about article {
+        width: 40%;
+    }
+
+}
+/* Desktop */
+@media (min-width: 960px) {
+    .container {
+        width: 940px;
+    }
+
+    .favorites img {
+        width: 23%;
+    }
+
+    .gallery-box, .image-box {
+        width: 30%;
+    }
+
+    .form-fields label {
+        width: 47%;
+    }
+
+    .about section {
+        width: 65%;
+    }
+
+    .about article {
+        width: 35%;
+    }
+
+}
+
+/* Scattered paint marks */
+body {
+    background-repeat: no-repeat;
+}
+
+main {
+    background-color: transparent;
+}
+
+/* Keep text on solid backgrounds */
+main > p, main > a {
+    background-color: #fffaf4;
+}
+
+.about-page {
+    background-image: url("images/paint/paint1.png"),
+                      url("images/paint/paint3.png"),
+                      url("images/paint/paint1.png"),
+                      url("images/paint/paint12.png"),
+                      url("images/paint/paint12.png"),
+                      url("images/paint/paint10.png"),
+                      url("images/paint/paint6.png");
+    background-position: 19% 30%, 81% 35%, 12% 39%, 43% 49%, 24% 53%, 56% 56%, 34% 90%;
+    background-size: 66px, 58px, 71px, 47px, 40px, 50px, 70px;
+}
+
+.bodypaint-page {
+    background-image: url("images/paint/paint10.png"),
+                      url("images/paint/paint7.png"),
+                      url("images/paint/paint7.png"),
+                      url("images/paint/paint9.png"),
+                      url("images/paint/paint3.png"),
+                      url("images/paint/paint7.png"),
+                      url("images/paint/paint12.png"),
+                      url("images/paint/paint6.png");
+    background-position: 19% 11%, 65% 34%, 12% 50%, 87% 55%, 73% 59%, 24% 72%, 56% 82%, 90% 89%;
+    background-size: 74px, 76px, 70px, 50px, 39px, 80px, 45px, 81px;
+}
+
+.contact-page {
+    background-image: url("images/paint/paint4.png"),
+                      url("images/paint/paint7.png"),
+                      url("images/paint/paint10.png"),
+                      url("images/paint/paint6.png"),
+                      url("images/paint/paint4.png"),
+                      url("images/paint/paint7.png"),
+                      url("images/paint/paint10.png"),
+                      url("images/paint/paint12.png");
+    background-position: 19% 15%, 81% 25%, 28% 32%, 65% 39%, 12% 43%, 87% 45%, 24% 64%, 56% 75%;
+    background-size: 75px, 43px, 49px, 49px, 46px, 60px, 65px, 72px;
+}
+
+.customdesigns-page {
+    background-image: url("images/paint/paint3.png"),
+                      url("images/paint/paint10.png"),
+                      url("images/paint/paint7.png"),
+                      url("images/paint/paint9.png"),
+                      url("images/paint/paint1.png"),
+                      url("images/paint/paint12.png"),
+                      url("images/paint/paint4.png"),
+                      url("images/paint/paint4.png"),
+                      url("images/paint/paint4.png");
+    background-position: 19% 19%, 81% 24%, 28% 37%, 43% 61%, 73% 68%, 24% 74%, 56% 78%, 90% 85%, 34% 87%;
+    background-size: 47px, 52px, 54px, 34px, 59px, 68px, 40px, 36px, 61px;
+}
+
+.designinspo-page {
+    background-image: url("images/paint/paint7.png"),
+                      url("images/paint/paint6.png"),
+                      url("images/paint/paint10.png"),
+                      url("images/paint/paint9.png"),
+                      url("images/paint/paint12.png"),
+                      url("images/paint/paint4.png"),
+                      url("images/paint/paint9.png"),
+                      url("images/paint/paint9.png"),
+                      url("images/paint/paint10.png");
+    background-position: 19% 13%, 81% 14%, 28% 24%, 87% 53%, 43% 54%, 24% 71%, 56% 78%, 90% 79%, 34% 90%;
+    background-size: 47px, 48px, 51px, 63px, 61px, 35px, 80px, 70px, 56px;
+}
+
+.faq-page {
+    background-image: url("images/paint/paint3.png"),
+                      url("images/paint/paint7.png"),
+                      url("images/paint/paint7.png"),
+                      url("images/paint/paint4.png"),
+                      url("images/paint/paint12.png"),
+                      url("images/paint/paint7.png"),
+                      url("images/paint/paint4.png"),
+                      url("images/paint/paint6.png"),
+                      url("images/paint/paint4.png"),
+                      url("images/paint/paint12.png"),
+                      url("images/paint/paint6.png");
+    background-position: 19% 9%, 81% 13%, 28% 19%, 65% 20%, 12% 33%, 87% 61%, 43% 63%, 73% 68%, 24% 80%, 56% 84%, 34% 93%;
+    background-size: 45px, 75px, 48px, 39px, 70px, 63px, 53px, 49px, 38px, 72px, 73px;
+}
+
+.gallery-page {
+    background-image: url("images/paint/paint6.png"),
+                      url("images/paint/paint9.png"),
+                      url("images/paint/paint4.png"),
+                      url("images/paint/paint6.png"),
+                      url("images/paint/paint3.png"),
+                      url("images/paint/paint3.png");
+    background-position: 19% 9%, 81% 13%, 65% 23%, 24% 35%, 56% 55%, 90% 72%;
+    background-size: 79px, 55px, 82px, 48px, 69px, 66px;
+}
+
+.glitterbar-page {
+    background-image: url("images/paint/paint6.png"),
+                      url("images/paint/paint6.png"),
+                      url("images/paint/paint10.png"),
+                      url("images/paint/paint10.png"),
+                      url("images/paint/paint10.png"),
+                      url("images/paint/paint10.png"),
+                      url("images/paint/paint9.png"),
+                      url("images/paint/paint9.png"),
+                      url("images/paint/paint3.png");
+    background-position: 19% 8%, 81% 15%, 28% 22%, 65% 23%, 12% 27%, 43% 50%, 73% 55%, 56% 60%, 34% 90%;
+    background-size: 50px, 56px, 43px, 52px, 76px, 81px, 34px, 77px, 54px;
+}
+
+.halloween-page {
+    background-image: url("images/paint/paint6.png"),
+                      url("images/paint/paint12.png"),
+                      url("images/paint/paint10.png"),
+                      url("images/paint/paint3.png"),
+                      url("images/paint/paint3.png"),
+                      url("images/paint/paint1.png"),
+                      url("images/paint/paint3.png"),
+                      url("images/paint/paint3.png"),
+                      url("images/paint/paint1.png");
+    background-position: 81% 36%, 28% 50%, 12% 71%, 87% 73%, 43% 74%, 73% 75%, 24% 78%, 56% 84%, 34% 95%;
+    background-size: 53px, 69px, 67px, 84px, 36px, 55px, 79px, 70px, 37px;
+}
+
+.index-page {
+    background-image: url("images/paint/paint12.png"),
+                      url("images/paint/paint7.png"),
+                      url("images/paint/paint1.png"),
+                      url("images/paint/paint9.png"),
+                      url("images/paint/paint12.png"),
+                      url("images/paint/paint3.png"),
+                      url("images/paint/paint6.png"),
+                      url("images/paint/paint10.png");
+    background-position: 19% 11%, 81% 13%, 87% 20%, 56% 28%, 90% 30%, 16% 44%, 48% 55%, 61% 78%;
+    background-size: 79px, 59px, 72px, 72px, 46px, 74px, 77px, 55px;
+}
+
+.uvglowpaint-page {
+    background-image: url("images/paint/paint6.png"),
+                      url("images/paint/paint7.png"),
+                      url("images/paint/paint6.png"),
+                      url("images/paint/paint9.png"),
+                      url("images/paint/paint12.png"),
+                      url("images/paint/paint7.png"),
+                      url("images/paint/paint6.png");
+    background-position: 81% 23%, 28% 26%, 12% 56%, 87% 60%, 43% 62%, 56% 69%, 90% 90%;
+    background-size: 46px, 43px, 38px, 33px, 42px, 65px, 49px;
+}
+
+@media (max-width: 959px) {
+    body[class] {
+        background-image: none;
+    }
+}
+
+.gallery-page .gallery-images {
+    border: 3px solid #3298c7;
+}

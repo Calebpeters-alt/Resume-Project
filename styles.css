@@ -1,0 +1,141 @@
+/* General Styles */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    color: #333333;
+    line-height: 1.5;
+}
+
+/* Header and Footer */
+header, footer {
+    background-color: #333333;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Header Text */
+header {
+    padding: 30px 15px;
+}
+
+header h1 {
+    font-size: 40px;
+    font-weight: bold;
+    color: white;
+    margin: 0;
+}
+
+header p {
+    font-size: 20px;
+    color: #eeeeee;
+    margin: 10px 0;
+}
+
+/* Navigation */
+nav {
+    display: flex;
+    flex-direction: column;
+    background-color: #444444;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    padding: 12px;
+}
+
+nav a:hover {
+    background-color: #666666;
+}
+
+/* Main Content */
+main {
+    width: 95%;
+    margin: 20px auto;
+    min-height: 300px;
+}
+
+.content-box {
+    background-color: white;
+    border: 1px solid #777777;
+    padding: 15px;
+    margin: 10px 0;
+    overflow-wrap: break-word;
+}
+
+main a {
+    color: #245a9c;
+}
+
+/* Flexbox Layouts */
+.resume-list, .project-list, .skills-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.skills-list {
+    list-style: none;
+    padding: 0;
+}
+
+/* Hover and Focus Styles */
+nav a:focus {
+    background-color: #666666;
+}
+
+main a:hover, main a:focus {
+    color: #333333;
+    text-decoration: underline;
+}
+
+.project-list .content-box:hover {
+    background-color: #eeeeee;
+    border-color: #333333;
+}
+
+/* Tablet Layout */
+@media (min-width: 768px) {
+    nav {
+        flex-direction: row;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    main {
+        max-width: 724px;
+    }
+
+    .resume-list, .project-list, .skills-list {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-between;
+    }
+
+    .resume-list .content-box,
+    .project-list .content-box,
+    .skills-list .content-box {
+        width: 48%;
+    }
+}
+
+/* Desktop Layout */
+@media (min-width: 1024px) {
+    main {
+        max-width: 940px;
+    }
+
+    .project-list .content-box,
+    .skills-list .content-box {
+        width: 32%;
+    }
+
+    header h1 {
+        font-size: 48px;
+    }
+}
